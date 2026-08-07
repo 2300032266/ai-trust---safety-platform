@@ -1,0 +1,6 @@
+{
+  "name": "AI Trust & Safety Platform",
+  "description": "Multi-agent e-commerce fraud detection, counterfeit product inspection, and fake review moderation platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
